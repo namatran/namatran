@@ -4,8 +4,7 @@
 
 # 💫 About Me:
 
-I'm a 11th grade student from Houston focused on **Full-Stack Development**.
-I also post content such as fitness/calisthenics, projects, self-growth/learning, and life/vlogs:
+I'm a 11th grade student learning Fullstack App Development
 
 ## 🌐 Socials:
 
