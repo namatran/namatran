@@ -14,14 +14,14 @@ I'm a 11th grade student learning Fullstack App Development
 
 ## 🚀 What I'm Building
 
-- Full-stack web apps with NextJS and React
-- I need to work on more projects incorporating CRUD database management.
+- Full-stack web apps with frameworks like NextJS and React
+- I need to work on more projects incorporating CRUD database management and user auth.
 
 # 💻 Tech Stack:
 ### Languages:
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ### Tools:
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
@@ -35,4 +35,4 @@ I'm a 11th grade student learning Fullstack App Development
 
 
 
-*Last updated: June 18, 2026*
+*Last updated: Jul 21, 2026*
