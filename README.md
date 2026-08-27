@@ -4,7 +4,7 @@
 
 # 💫 About Me:
 
-I'm a 11th grade student learning Fullstack App Development
+I'm a 16yr old kid learning how to build before I'm qualified.
 
 ## 🌐 Socials:
 
