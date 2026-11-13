@@ -4,7 +4,7 @@
 
 # 💫 About Me:
 
-I'm a 16yr old kid learning how to build before I'm qualified.
+I'm a 17yr old kid learning how to build before I'm qualified.
 
 ## 🌐 Socials:
 
