@@ -4,7 +4,7 @@
 
 ### currently
 
-- running **[khsbell.com](https://khsbell.com)**, a countdown to the next bell for Klein High (mac menu bar app + website)
+- leading **[klein cs club](https://github.com/Klein-CS-Club)**, the coding club i revived, ~11 members building software for teachers and local partners
 
 ### project highlights
 
